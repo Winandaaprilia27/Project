@@ -1,0 +1,30 @@
+/* HEADER */
+#main-header {
+    background-color: #d9a404;
+}
+
+#logo {
+    width: 60px;
+    height: 60px;
+}
+
+/* HERO SECTION */
+#hero {
+    height: 100vh;
+    background: url('../img/hero-bg.jpg') no-repeat center center;
+    background-size: cover;
+    position: relative;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+}
+
+#hero-image {
+    width: 160px;
+    height: 160px;
+    border: 4px solid white;
+}
+
+#hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
